@@ -287,7 +287,7 @@ function PlasmicNewsletter__RenderFunc(props: {
                     sty.dirtNavLink___00GxW
                   )}
                   href={"/archive"}
-                  label={"Blog"}
+                  label={"The Archive"}
                 />
 
                 <DirtNavLink
