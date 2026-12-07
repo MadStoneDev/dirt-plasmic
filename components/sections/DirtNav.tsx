@@ -209,7 +209,7 @@ export function DirtNav({
 
       {/* ── Full-screen menu overlay ── */}
       <div
-        className={`fixed inset-0 z-9999 ${menuBg} transition-transform duration-400 ease-in-out ${
+        className={`fixed inset-0 z-9999 flex flex-col ${menuBg} transition-transform duration-400 ease-in-out ${
           menuOpen
             ? "translate-x-0 pointer-events-auto"
             : "-translate-x-full pointer-events-none"
@@ -250,8 +250,10 @@ export function DirtNav({
           </div>
         </button>
 
-        {/* Menu content */}
-        <div className="flex flex-col justify-between h-full px-5 md:px-8 py-20 md:py-40 overflow-y-auto">
+        {/* Menu content — at least the top half of the screen, more if the
+            links need it (then it scrolls once it fills the screen). pb-10
+            is the 40px gap between the last link and the image below. */}
+        <div className="flex flex-col min-h-1/2 shrink px-5 md:px-8 pt-20 md:pt-40 pb-10 overflow-y-auto">
           {/* Links */}
           <div ref={linksContainerRef} className="grow flex flex-col gap-2 md:gap-4 justify-start">
             {linkItems.map((child, i) => (
@@ -270,13 +272,20 @@ export function DirtNav({
           </div>
         </div>
 
-        {/* Bottom image */}
+        {/* Bottom image — fills whatever is left below the menu content: it
+            starts at the halfway line, or below the links if they reach
+            further down. If the full-width image is taller than that space,
+            its top sits at the start of the space and the overflow is clipped
+            at the bottom edge; if it's shorter, it sits flush with the bottom
+            edge. The auto top margin does this: it pushes the image down when
+            there's spare room and collapses to 0 when there isn't. On very
+            short screens the space can shrink to nothing, hiding the image. */}
         {menuImage && (
-            <div className="absolute bottom-0 left-0 right-0 shrink-0">
+            <div className="flex-1 min-h-0 flex flex-col overflow-hidden pointer-events-none">
               <img
                   src={menuImage}
                   alt=""
-                  className="w-full object-bottom object-cover"
+                  className="mt-auto w-full h-auto max-w-none shrink-0"
               />
             </div>
         )}
