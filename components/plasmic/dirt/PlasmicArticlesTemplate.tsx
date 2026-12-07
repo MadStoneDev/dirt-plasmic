@@ -385,7 +385,7 @@ function PlasmicArticlesTemplate__RenderFunc(props: {
                         legacyBehavior={false}
                         platform={"nextjs"}
                       >
-                        {"< Blog"}
+                        {"< The Archive"}
                       </PlasmicLink__>
                       <PlasmicLink__
                         className={classNames(
@@ -402,7 +402,7 @@ function PlasmicArticlesTemplate__RenderFunc(props: {
                       >
                         {hasVariant(globalVariants, "screen", "mobile")
                           ? "<"
-                          : "< Blog"}
+                          : "<"}
                       </PlasmicLink__>
                       <div
                         className={classNames(
