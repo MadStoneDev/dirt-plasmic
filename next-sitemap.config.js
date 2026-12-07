@@ -12,7 +12,7 @@ module.exports = {
       { userAgent: "*", allow: "/" },
     ],
   },
-  // /blog/* is owned by the dynamic sitemap; exclude the article pages (and the
+  // /archive/* is owned by the dynamic sitemap; exclude the article pages (and the
   // sitemap route itself) from the static sitemap to avoid duplicate URLs.
-  exclude: ["/plasmic-host", "/blog/*", "/server-sitemap-blog.xml"],
+  exclude: ["/plasmic-host", "/archive/*", "/server-sitemap-blog.xml"],
 };

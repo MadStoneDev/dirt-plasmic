@@ -5,7 +5,7 @@
 // output only knows the slugs that existed at build time, so it would miss
 // those. This route queries the CMS on every request, so newly published
 // articles appear in the sitemap immediately. The static sitemap excludes
-// /blog/* (see next-sitemap.config.js) to avoid duplicating these URLs.
+// /archive/* (see next-sitemap.config.js) to avoid duplicating these URLs.
 import type { GetServerSideProps } from "next";
 import { getServerSideSitemapLegacy } from "next-sitemap";
 import { getPublishedArticles } from "../../utils/plasmic-cms";
@@ -14,7 +14,7 @@ import { seoDefaults } from "@/config/seo-defaults";
 export const getServerSideProps: GetServerSideProps = async (ctx) => {
   const articles = await getPublishedArticles();
   const fields = articles.map((a) => ({
-    loc: `${seoDefaults.siteUrl}/blog/${a.slug}`,
+    loc: `${seoDefaults.siteUrl}/archive/${a.slug}`,
     lastmod: new Date(a.updatedAt || a.publishedDate).toISOString(),
     changefreq: "weekly" as const,
     priority: 0.7,

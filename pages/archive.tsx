@@ -17,7 +17,7 @@ import {
 
 export const getStaticProps: GetStaticProps = async context => {
   const queryCache = await extractPlasmicQueryData(
-    <PageParamsProvider__ route={"/blog"} params={context.params}>
+    <PageParamsProvider__ route={"/archive"} params={context.params}>
       <PlasmicArchive />
     </PageParamsProvider__>
   );
@@ -58,17 +58,17 @@ function Blog({
   return (
     <>
       <SEO
-        pageName="Blog"
+        pageName="The Archive"
         description="Insights on branding, positioning and messaging for construction, AEC software, property and building-material companies — from the team at DIRT."
         jsonLdType="CollectionPage"
         skipCanonical
         breadcrumbs={[
           { name: "Home", url: "/" },
-          { name: "Blog", url: "/blog" },
+          { name: "The Archive", url: "/archive" },
         ]}
         itemList={articles.map(a => ({
           title: a.title,
-          url: `/blog/${a.slug}`,
+          url: `/archive/${a.slug}`,
           datePublished: a.publishedDate,
         }))}
       />

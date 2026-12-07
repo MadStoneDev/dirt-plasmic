@@ -34,7 +34,7 @@ export const getStaticProps: GetStaticProps = async context => {
 
   // Prefetch the Plasmic CMS queries the template renders (the article body).
   const queryCache = await extractPlasmicQueryData(
-    <PageParamsProvider__ route={"/blog/[slug]"} params={context.params}>
+    <PageParamsProvider__ route={"/archive/[slug]"} params={context.params}>
       <PlasmicArticlesTemplate />
     </PageParamsProvider__>
   );
@@ -68,7 +68,7 @@ function ArticlesTemplate({
   const authorSameAs = [author?.linkedInLink, author?.website].filter(
     (u): u is string => Boolean(u),
   );
-  const canonical = `${seoDefaults.siteUrl}/blog/${article.slug}`;
+  const canonical = `${seoDefaults.siteUrl}/archive/${article.slug}`;
   const coverImage = article.coverImage?.url;
 
   const plainBody = htmlToPlainText(article.body);
@@ -93,8 +93,8 @@ function ArticlesTemplate({
           : {})}
         breadcrumbs={[
           { name: "Home", url: "/" },
-          { name: "Blog", url: "/blog" },
-          { name: article.title, url: `/blog/${article.slug}` },
+          { name: "The Archive", url: "/archive" },
+          { name: article.title, url: `/archive/${article.slug}` },
         ]}
         {...(authorName
           ? {

@@ -52,6 +52,18 @@ const nextConfig: NextConfig = {
         destination: "https://thedirtagency.com/:path*",
         permanent: true,
       },
+      // The blog moved from /blog to /archive ("The Archive"). Keep old links
+      // and indexed URLs working and pass their search ranking to the new URLs.
+      {
+        source: "/blog",
+        destination: "/archive",
+        permanent: true,
+      },
+      {
+        source: "/blog/:slug*",
+        destination: "/archive/:slug*",
+        permanent: true,
+      },
     ];
   },
 };
