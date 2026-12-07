@@ -250,19 +250,19 @@ function PlasmicContact__RenderFunc(props: {
                 <DirtNavLink
                   className={classNames(
                     "__wab_instance",
-                    sty.dirtNavLink__hSjhL
+                    sty.dirtNavLink___5Jhnt
                   )}
-                  href={"/archive"}
-                  label={"Blog"}
+                  href={"/about"}
+                  label={"About"}
                 />
 
                 <DirtNavLink
                   className={classNames(
                     "__wab_instance",
-                    sty.dirtNavLink___5Jhnt
+                    sty.dirtNavLink__hSjhL
                   )}
-                  href={"/about"}
-                  label={"About"}
+                  href={"/archive"}
+                  label={"The Archive"}
                 />
 
                 <DirtNavLink

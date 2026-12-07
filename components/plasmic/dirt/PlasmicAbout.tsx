@@ -288,7 +288,7 @@ function PlasmicAbout__RenderFunc(props: {
                     sty.dirtNavLink__dJ2Gi
                   )}
                   href={"/archive"}
-                  label={"Blog"}
+                  label={"The Archive"}
                 />
 
                 <DirtNavLink
