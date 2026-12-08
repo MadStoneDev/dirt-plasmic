@@ -84,6 +84,10 @@ export function SliderSection({
   // Max width of the thumb label (centered under the thumb).
   const labelMaxWidth = isLg ? 200 : 108;
 
+  // Width of the (invisible) native range thumb — must match the
+  // ::-webkit-slider-thumb / ::-moz-range-thumb width in the <style> below.
+  const NATIVE_THUMB = 64;
+
   const handleSliderChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setCurrentStep(parseInt(e.target.value));
   };
@@ -197,7 +201,14 @@ export function SliderSection({
                 <div
                   className="absolute pointer-events-none transition-all duration-200 ease-out"
                   style={{
-                    left: `calc(${(displayStep / (stopsData.length - 1)) * 100}%)`,
+                    // Match the native range thumb's travel: its centre moves
+                    // from THUMB/2 to (100% - THUMB/2), not 0 to 100%. Using
+                    // 0–100% made the drawn octagon drift from the real thumb,
+                    // so on narrow screens tapping/dragging to the 5th stop
+                    // snapped to the 6th (and the 2nd to the 1st).
+                    left: `calc(${NATIVE_THUMB / 2}px + ${
+                      displayStep / Math.max(1, stopsData.length - 1)
+                    } * (100% - ${NATIVE_THUMB}px))`,
                     top: "50%",
                     transform: "translate(-50%, -50%)",
                   }}
