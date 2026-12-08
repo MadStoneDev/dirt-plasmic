@@ -30,12 +30,12 @@
         {
           "type": "renderModule",
           "assetId": "PsrXtMg1_Gbw",
-          "checksum": "044a170d0f6fcf692ab06426dc65ff13"
+          "checksum": "16cc69235406cc55323c6d6d9c0b1ac7"
         },
         {
           "type": "cssRules",
           "assetId": "PsrXtMg1_Gbw",
-          "checksum": "044a170d0f6fcf692ab06426dc65ff13"
+          "checksum": "16cc69235406cc55323c6d6d9c0b1ac7"
         },
         {
           "type": "image",
@@ -636,6 +636,11 @@
           "assetId": "8kaaMUEQHxomwqwuKNMozy",
           "type": "projectCss",
           "checksum": "978b865b39db5a7fdf65f60a2552b859"
+        },
+        {
+          "type": "image",
+          "assetId": "J8MW80nubN67",
+          "checksum": "d35f494fd3b5a8c81dc2233c92621547"
         }
       ],
       "codegenVersion": "0.0.3"

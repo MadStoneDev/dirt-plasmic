@@ -168,6 +168,7 @@ export type PlasmicHomepage__OverridesType = {
   companiesWeCoveredInDirt?: Flex__<typeof CompanyCarouselSection>;
   dirtRichText?: Flex__<typeof DirtRichText>;
   painPointsSection?: Flex__<typeof PainPointsSection>;
+  freeBox?: Flex__<"div">;
   signsCtaSection?: Flex__<typeof SignsCTASection>;
   dirtFrameworkSection?: Flex__<typeof DirtFrameworkSection>;
   dirtProcessSection?: Flex__<typeof DirtProcessSection>;
@@ -426,8 +427,8 @@ function PlasmicHomepage__RenderFunc(props: {
           </CompanyCarouselSection>
           <InfoSection
             className={classNames("__wab_instance", sty.infoSection__tRzrb)}
-            ctaLabel={"Dig in with a call"}
-            ctaLink={"/contact"}
+            ctaLabel={"We make it happen"}
+            ctaLink={"/about"}
             heading={
               "Your website can explain your software. And still not sell a damn thing."
             }
@@ -589,6 +590,17 @@ function PlasmicHomepage__RenderFunc(props: {
               label={"Everyone wants a free trial. Nobody wants to pay."}
             />
           </PainPointsSection>
+          <div
+            data-plasmic-name={"freeBox"}
+            data-plasmic-override={overrides.freeBox}
+            className={classNames("all", sty.freeBox)}
+          >
+            <div className={classNames("all", "__wab_text", sty.text__cP9Oh)}>
+              {
+                "We help you make the tough, strategic calls about who you serve and how you win."
+              }
+            </div>
+          </div>
           <SignsCTASection
             data-plasmic-name={"signsCtaSection"}
             data-plasmic-override={overrides.signsCtaSection}
@@ -744,7 +756,7 @@ function PlasmicHomepage__RenderFunc(props: {
             heading={"Our reputation is ~~soiled~~"}
             headingHighlight={"solid"}
             image={
-              "/plasmic/dirt/images/architectATableOntopOfADirtMoundJpg.jpg"
+              "/plasmic/dirt/images/architectWorkingAtHisDeskOnTopOfADirtMoundPng.png"
             }
             layout={"imageRight"}
             richText={
@@ -1263,6 +1275,7 @@ const PlasmicDescendants = {
     "companiesWeCoveredInDirt",
     "dirtRichText",
     "painPointsSection",
+    "freeBox",
     "signsCtaSection",
     "dirtFrameworkSection",
     "dirtProcessSection",
@@ -1281,6 +1294,7 @@ const PlasmicDescendants = {
   companiesWeCoveredInDirt: ["companiesWeCoveredInDirt"],
   dirtRichText: ["dirtRichText"],
   painPointsSection: ["painPointsSection"],
+  freeBox: ["freeBox"],
   signsCtaSection: ["signsCtaSection"],
   dirtFrameworkSection: ["dirtFrameworkSection"],
   dirtProcessSection: ["dirtProcessSection"],
@@ -1304,6 +1318,7 @@ type NodeDefaultElementType = {
   companiesWeCoveredInDirt: typeof CompanyCarouselSection;
   dirtRichText: typeof DirtRichText;
   painPointsSection: typeof PainPointsSection;
+  freeBox: "div";
   signsCtaSection: typeof SignsCTASection;
   dirtFrameworkSection: typeof DirtFrameworkSection;
   dirtProcessSection: typeof DirtProcessSection;
@@ -1385,6 +1400,7 @@ export const PlasmicHomepage = Object.assign(
     companiesWeCoveredInDirt: makeNodeComponent("companiesWeCoveredInDirt"),
     dirtRichText: makeNodeComponent("dirtRichText"),
     painPointsSection: makeNodeComponent("painPointsSection"),
+    freeBox: makeNodeComponent("freeBox"),
     signsCtaSection: makeNodeComponent("signsCtaSection"),
     dirtFrameworkSection: makeNodeComponent("dirtFrameworkSection"),
     dirtProcessSection: makeNodeComponent("dirtProcessSection"),

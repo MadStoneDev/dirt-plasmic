@@ -659,6 +659,11 @@
           "id": "iErznrh1EFVT",
           "name": "Background - Footer Adjusted Midground New.png",
           "filePath": "../public/plasmic/dirt/images/backgroundFooterAdjustedMidgroundNewPng.png"
+        },
+        {
+          "id": "J8MW80nubN67",
+          "name": "Architect working at his desk on top of a dirt mound.png",
+          "filePath": "../public/plasmic/dirt/images/architectWorkingAtHisDeskOnTopOfADirtMoundPng.png"
         }
       ],
       "indirect": false,
@@ -1891,6 +1896,6 @@
   "nextjsConfig": {
     "pagesDir": "../pages"
   },
-  "cliVersion": "0.1.388",
-  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.388/dist/plasmic.schema.json"
+  "cliVersion": "0.1.389",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.389/dist/plasmic.schema.json"
 }
