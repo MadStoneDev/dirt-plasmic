@@ -8,13 +8,28 @@ export interface PainPointsSectionProps {
   subheading?: string;
   children?: ReactNode;
   slides?: ReactNode;
+  /** Top padding in px on desktop (md+). Default 160. */
+  paddingTop?: number;
+  /** Bottom padding in px on desktop (md+). Default 160. */
+  paddingBottom?: number;
+  /** Top padding in px on mobile. Default 64. */
+  mobilePaddingTop?: number;
+  /** Bottom padding in px on mobile. Default 64. */
+  mobilePaddingBottom?: number;
 }
+
+const toPx = (v?: number) =>
+  typeof v === "number" && Number.isFinite(v) ? `${v}px` : undefined;
 
 export function PainPointsSection({
   heading,
   subheading,
   children,
   slides,
+  paddingTop,
+  paddingBottom,
+  mobilePaddingTop,
+  mobilePaddingBottom,
 }: PainPointsSectionProps) {
   const [checkedCount, setCheckedCount] = useState(0);
 
@@ -39,7 +54,18 @@ export function PainPointsSection({
   };
 
   return (
-    <section className="py-16 md:py-40 px-4 bg-dirt-deep" style={{ gridColumn: "1 / -1" }}>
+    <section
+      className="px-4 bg-dirt-deep pt-[var(--pp-pt-m,4rem)] pb-[var(--pp-pb-m,4rem)] md:pt-[var(--pp-pt,10rem)] md:pb-[var(--pp-pb,10rem)]"
+      style={
+        {
+          gridColumn: "1 / -1",
+          "--pp-pt": toPx(paddingTop),
+          "--pp-pb": toPx(paddingBottom),
+          "--pp-pt-m": toPx(mobilePaddingTop),
+          "--pp-pb-m": toPx(mobilePaddingBottom),
+        } as React.CSSProperties
+      }
+    >
       <div className="grid lg:grid-cols-2 gap-12">
         {/* Left Column - Headings and Checkboxes */}
         <div className="flex flex-col justify-center">

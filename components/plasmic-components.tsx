@@ -310,6 +310,26 @@ registerComponent(PainPointsSection, {
         },
       ],
     },
+    paddingTop: {
+      type: "number",
+      displayName: "Padding Top (desktop, px)",
+      defaultValueHint: 160,
+    },
+    paddingBottom: {
+      type: "number",
+      displayName: "Padding Bottom (desktop, px)",
+      defaultValueHint: 160,
+    },
+    mobilePaddingTop: {
+      type: "number",
+      displayName: "Padding Top (mobile, px)",
+      defaultValueHint: 64,
+    },
+    mobilePaddingBottom: {
+      type: "number",
+      displayName: "Padding Bottom (mobile, px)",
+      defaultValueHint: 64,
+    },
   },
   importPath: "./components/sections/PainPointsSection",
 });
