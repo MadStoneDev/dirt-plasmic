@@ -741,7 +741,7 @@ function PlasmicAbout__RenderFunc(props: {
             data-plasmic-name={"footerSection"}
             data-plasmic-override={overrides.footerSection}
             backgroundImage={
-              "/plasmic/dirt/images/backgroundFooterBackdropNewPng.png"
+              "/plasmic/dirt/images/dirtFooterBackgroundBackdropDesktopRevampedAvif.avif"
             }
             bottomRightLink={
               "https://www.reddit.com/r/NatureIsFuckingLit/comments/1g015ns/elephant_throwing_dirt_on_a_crocodile_for_some/"

@@ -1187,7 +1187,7 @@ function PlasmicHomepage__RenderFunc(props: {
             data-plasmic-name={"footerSection"}
             data-plasmic-override={overrides.footerSection}
             backgroundImage={
-              "/plasmic/dirt/images/backgroundFooterBackdropNewPng.png"
+              "/plasmic/dirt/images/dirtFooterBackgroundBackdropDesktopRevampedAvif.avif"
             }
             bottomRightLink={
               "https://www.reddit.com/r/NatureIsFuckingLit/comments/1g015ns/elephant_throwing_dirt_on_a_crocodile_for_some/"
@@ -1220,7 +1220,7 @@ function PlasmicHomepage__RenderFunc(props: {
             link2Url={"/contact"}
             linksHeading={"Get your hands dirty"}
             midgroundImage={
-              "/plasmic/dirt/images/backgroundFooterAdjustedMidgroundNewPng.png"
+              "/plasmic/dirt/images/dirtFooterMidgroundDesktopRevampedPng.png"
             }
             mobileBackgroundImage={
               hasVariant(globalVariants, "screen", "mobile")

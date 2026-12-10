@@ -160,6 +160,20 @@
           "scheme": "blackbox",
           "componentType": "page",
           "path": "/archive"
+        },
+        {
+          "id": "y3z-8oA1vVEH",
+          "name": "LeadMagnet",
+          "type": "managed",
+          "projectId": "8kaaMUEQHxomwqwuKNMozy",
+          "renderModuleFilePath": "plasmic/dirt/PlasmicLeadMagnet.tsx",
+          "importSpec": {
+            "modulePath": "../pages/resource.tsx"
+          },
+          "cssFilePath": "plasmic/dirt/PlasmicLeadMagnet.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/resource"
         }
       ],
       "icons": [
@@ -664,6 +678,51 @@
           "id": "J8MW80nubN67",
           "name": "Architect working at his desk on top of a dirt mound.png",
           "filePath": "../public/plasmic/dirt/images/architectWorkingAtHisDeskOnTopOfADirtMoundPng.png"
+        },
+        {
+          "id": "eMDOoXxR7gny",
+          "name": "DIRT Footer Midground Desktop_Revamped.png",
+          "filePath": "../public/plasmic/dirt/images/dirtFooterMidgroundDesktopRevampedPng.png"
+        },
+        {
+          "id": "XgLnn3eNRXFB",
+          "name": "DIRT Footer Background Backdrop Desktop_Revamped.avif",
+          "filePath": "../public/plasmic/dirt/images/dirtFooterBackgroundBackdropDesktopRevampedAvif.avif"
+        },
+        {
+          "id": "lKbHnYQKXYt9",
+          "name": "Burgundy AEC Strategy Booklet in Soil.png",
+          "filePath": "../public/plasmic/dirt/images/burgundyAecStrategyBookletInSoilPng.png"
+        },
+        {
+          "id": "fawu5jwKZGo9",
+          "name": "DIRT AEC Tech Brand Playbook.png",
+          "filePath": "../public/plasmic/dirt/images/dirtAecTechBrandPlaybookPng.png"
+        },
+        {
+          "id": "egxA5bLWiKf7",
+          "name": "Message Icon.png",
+          "filePath": "../public/plasmic/dirt/images/messageIconPng.png"
+        },
+        {
+          "id": "uJvjE3a_G2tn",
+          "name": "Enevelope Icon.png",
+          "filePath": "../public/plasmic/dirt/images/enevelopeIconPng.png"
+        },
+        {
+          "id": "FwSI46Bsy5L1",
+          "name": "Quote Marks Deep Red.png",
+          "filePath": "../public/plasmic/dirt/images/quoteMarksDeepRedPng.png"
+        },
+        {
+          "id": "Vv9rMYO9tKPF",
+          "name": "Quote Marks.png",
+          "filePath": "../public/plasmic/dirt/images/quoteMarksPng.png"
+        },
+        {
+          "id": "nXzQ3W1uOceK",
+          "name": "Background - Footer Mobile_Revamped.png",
+          "filePath": "../public/plasmic/dirt/images/backgroundFooterMobileRevampedPng.png"
         }
       ],
       "indirect": false,
