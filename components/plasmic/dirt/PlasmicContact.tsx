@@ -262,7 +262,7 @@ function PlasmicContact__RenderFunc(props: {
                     sty.dirtNavLink__hSjhL
                   )}
                   href={"/archive"}
-                  label={"The Archive"}
+                  label={"READ THIS"}
                 />
 
                 <DirtNavLink
@@ -283,7 +283,7 @@ function PlasmicContact__RenderFunc(props: {
             data-plasmic-name={"footerSection"}
             data-plasmic-override={overrides.footerSection}
             backgroundImage={
-              "/plasmic/dirt/images/backgroundFooterBackdropNewPng.png"
+              "/plasmic/dirt/images/dirtFooterBackgroundBackdropDesktopRevampedAvif.avif"
             }
             bottomRightLink={
               "https://www.reddit.com/r/NatureIsFuckingLit/comments/1g015ns/elephant_throwing_dirt_on_a_crocodile_for_some/"
@@ -316,10 +316,10 @@ function PlasmicContact__RenderFunc(props: {
             link2Url={"/contact"}
             linksHeading={"Get your hands dirty"}
             midgroundImage={
-              "/plasmic/dirt/images/backgroundFooterAdjustedMidgroundNewPng.png"
+              "/plasmic/dirt/images/dirtFooterMidgroundDesktopRevampedPng.png"
             }
             mobileBackgroundImage={
-              "/plasmic/dirt/images/backgroundFooterMobileNewPng.png"
+              "/plasmic/dirt/images/backgroundFooterMobileRevampedPng.png"
             }
             newsletterChildren={
               <PlasmicImg__

@@ -243,8 +243,16 @@ function PlasmicLeadMagnet__RenderFunc(props: {
                     "__wab_instance",
                     sty.dirtNavLink__xNb90
                   )}
-                  href={"/services"}
-                  label={"Services"}
+                  href={
+                    hasVariant(globalVariants, "screen", "tablet")
+                      ? "/archive"
+                      : "/services"
+                  }
+                  label={
+                    hasVariant(globalVariants, "screen", "tablet")
+                      ? "READ THIS"
+                      : "Services"
+                  }
                 />
 
                 <DirtNavLink

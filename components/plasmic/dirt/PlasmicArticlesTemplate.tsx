@@ -321,7 +321,7 @@ function PlasmicArticlesTemplate__RenderFunc(props: {
                     sty.dirtNavLink__aVeJg
                   )}
                   href={"/archive"}
-                  label={"The Archive"}
+                  label={"READ THIS"}
                 />
 
                 <DirtNavLink

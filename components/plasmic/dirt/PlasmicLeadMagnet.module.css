@@ -30,6 +30,11 @@
   max-width: 100%;
   object-fit: cover;
 }
+@media (max-width: 1023px) {
+  .dirtNavLink__kv56N:global(.__wab_instance) {
+    display: none;
+  }
+}
 .dirtNavLink___8Afap:global(.__wab_instance) {
   max-width: 100%;
   object-fit: cover;

@@ -369,7 +369,7 @@ function PlasmicArchive__RenderFunc(props: {
                     sty.dirtNavLink__ugduj
                   )}
                   href={"/archive"}
-                  label={"The Archive"}
+                  label={"READ THIS"}
                 />
 
                 <DirtNavLink

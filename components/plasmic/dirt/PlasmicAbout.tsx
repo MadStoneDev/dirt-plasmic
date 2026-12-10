@@ -288,7 +288,7 @@ function PlasmicAbout__RenderFunc(props: {
                     sty.dirtNavLink__dJ2Gi
                   )}
                   href={"/archive"}
-                  label={"The Archive"}
+                  label={"READ THIS"}
                 />
 
                 <DirtNavLink
@@ -774,12 +774,12 @@ function PlasmicAbout__RenderFunc(props: {
             link2Url={"/contact"}
             linksHeading={"Get your hands dirty"}
             midgroundImage={
-              "/plasmic/dirt/images/backgroundFooterAdjustedMidgroundNewPng.png"
+              "/plasmic/dirt/images/dirtFooterMidgroundDesktopRevampedPng.png"
             }
             mobileBackgroundImage={
               hasVariant(globalVariants, "screen", "mobile")
-                ? "/plasmic/dirt/images/backgroundFooterMobileNewPng.png"
-                : "/plasmic/dirt/images/backgroundFooterMobileNewPng.png"
+                ? "/plasmic/dirt/images/backgroundFooterMobileRevampedPng.png"
+                : "/plasmic/dirt/images/backgroundFooterMobileRevampedPng.png"
             }
             newsletterChildren={
               <PlasmicImg__

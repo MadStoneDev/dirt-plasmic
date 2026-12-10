@@ -354,7 +354,7 @@ function PlasmicHomepage__RenderFunc(props: {
                     sty.dirtNavLink__ggi8U
                   )}
                   href={"/archive"}
-                  label={"The Archive"}
+                  label={"READ THIS"}
                 />
 
                 <DirtNavLink
@@ -1224,7 +1224,7 @@ function PlasmicHomepage__RenderFunc(props: {
             }
             mobileBackgroundImage={
               hasVariant(globalVariants, "screen", "mobile")
-                ? "/plasmic/dirt/images/backgroundFooterMobileNewPng.png"
+                ? "/plasmic/dirt/images/backgroundFooterMobileRevampedPng.png"
                 : "/plasmic/dirt/images/backgroundFooterMobileNewPng.png"
             }
             newsletterChildren={

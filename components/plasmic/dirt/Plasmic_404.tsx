@@ -258,7 +258,7 @@ function Plasmic_404__RenderFunc(props: {
                     sty.dirtNavLink__ue0FF
                   )}
                   href={"/archive"}
-                  label={"The Archive"}
+                  label={"READ THIS"}
                 />
 
                 <DirtNavLink
