@@ -100,17 +100,17 @@ export function generateDynamicMetadata($q: any, $ctx: PageCtx) {
   return {
     title: "About DIRT | Branding for the Built Environment",
     description:
-      "In industries where every bid and every project counts, the brands that communicate best will win again and again. We know exactly how to create memorable, project-winning brands. In fact, we’ve done it for years.",
+      "Founded by Nikita Morell, DIRT helps construction, ConTech and product brands sharpen their positioning and messaging to win more work.",
     openGraph: {
       title: "About DIRT | Branding for the Built Environment",
       description:
-        "In industries where every bid and every project counts, the brands that communicate best will win again and again. We know exactly how to create memorable, project-winning brands. In fact, we’ve done it for years."
+        "Founded by Nikita Morell, DIRT helps construction, ConTech and product brands sharpen their positioning and messaging to win more work."
     },
     twitter: {
       card: "summary" as const,
       title: "About DIRT | Branding for the Built Environment",
       description:
-        "In industries where every bid and every project counts, the brands that communicate best will win again and again. We know exactly how to create memorable, project-winning brands. In fact, we’ve done it for years."
+        "Founded by Nikita Morell, DIRT helps construction, ConTech and product brands sharpen their positioning and messaging to win more work."
     },
     alternates: { canonical: "/about" }
   };

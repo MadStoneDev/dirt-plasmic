@@ -77,25 +77,25 @@ import { CompanyCarouselSection } from "../../sections/CompanyCarouselSection"; 
 import { BrandItem } from "../../sections/BrandItem"; // plasmic-import: n6yARC8wCw5J/codeComponent
 import { InfoSection } from "../../sections/InfoSection"; // plasmic-import: 3w9ZT_4EuJCw/codeComponent
 import { DirtRichText } from "../../sections/DirtRichText"; // plasmic-import: nKt2zrpkFSyY/codeComponent
+import { TestimonialSection } from "../../sections/TestimonialSection"; // plasmic-import: 19614fshNGrI/codeComponent
 import { PainPointsSection } from "../../sections/PainPointsSection"; // plasmic-import: a6zcK0cc2pSa/codeComponent
 import { PainPointCheckbox } from "../../sections/PainPointCheckbox"; // plasmic-import: -4VXY6ZJhgvD/codeComponent
 import { PainPointSlide } from "../../sections/PainPointSlide"; // plasmic-import: 5HzjLrOXVhOC/codeComponent
-import { SignsCTASection } from "../../sections/SignsCTASection"; // plasmic-import: 3hNXXIJF-DSf/codeComponent
-import { SignsCTAItem } from "../../sections/SignsCTAItem"; // plasmic-import: qYuP0KLLo7r4/codeComponent
-import { DirtFrameworkSection } from "../../sections/DirtFrameworkSection"; // plasmic-import: hjSOs7Mv8Nv8/codeComponent
-import { DirtFrameworkBlock } from "../../sections/DirtFrameworkBlock"; // plasmic-import: ks6B6gJ4vFGq/codeComponent
-import { DirtProcessSection } from "../../sections/DirtProcessSection"; // plasmic-import: RtT6x1K_HM6p/codeComponent
-import { DirtProcessStep } from "../../sections/DirtProcessStep"; // plasmic-import: eRsQ7U7TAK34/codeComponent
-import { TestimonialSection } from "../../sections/TestimonialSection"; // plasmic-import: 19614fshNGrI/codeComponent
 import { ThreeReasonsSection } from "../../sections/ThreeReasonsSection"; // plasmic-import: wg-w-3Zg2_WL/codeComponent
 import { ThreeReasonsItem } from "../../sections/ThreeReasonsItem"; // plasmic-import: it6z1sUkm2kP/codeComponent
-import { SliderSection } from "../../sections/SliderSection"; // plasmic-import: rEkupWVe7ncE/codeComponent
-import { SliderStop } from "../../sections/SliderStop"; // plasmic-import: 8ktG5wYjJs7S/codeComponent
+import { DirtFrameworkSection } from "../../sections/DirtFrameworkSection"; // plasmic-import: hjSOs7Mv8Nv8/codeComponent
+import { DirtFrameworkBlock } from "../../sections/DirtFrameworkBlock"; // plasmic-import: ks6B6gJ4vFGq/codeComponent
 import { DirtFilesSection } from "../../sections/DirtFilesSection"; // plasmic-import: BPSe7oQrItqb/codeComponent
 import { DirtFile } from "../../sections/DirtFile"; // plasmic-import: dvgTT-ZEN2C8/codeComponent
 import { DirtFileSubItem } from "../../sections/DirtFileSubItem"; // plasmic-import: 3uB7FZW9uHTa/codeComponent
+import { DirtProcessSection } from "../../sections/DirtProcessSection"; // plasmic-import: RtT6x1K_HM6p/codeComponent
+import { DirtProcessStep } from "../../sections/DirtProcessStep"; // plasmic-import: eRsQ7U7TAK34/codeComponent
 import { ProsConsSection } from "../../sections/ProsConsSection"; // plasmic-import: qgjtoWkw9uzC/codeComponent
 import { ProsConsItem } from "../../sections/ProsConsItem"; // plasmic-import: xQe3SecThtay/codeComponent
+import { SliderSection } from "../../sections/SliderSection"; // plasmic-import: rEkupWVe7ncE/codeComponent
+import { SliderStop } from "../../sections/SliderStop"; // plasmic-import: 8ktG5wYjJs7S/codeComponent
+import { SignsCTASection } from "../../sections/SignsCTASection"; // plasmic-import: 3hNXXIJF-DSf/codeComponent
+import { SignsCTAItem } from "../../sections/SignsCTAItem"; // plasmic-import: qYuP0KLLo7r4/codeComponent
 import { FooterSection } from "../../sections/FooterSection"; // plasmic-import: I7Z-mxcvFz5C/codeComponent
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: 8kaaMUEQHxomwqwuKNMozy/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: 8kaaMUEQHxomwqwuKNMozy/styleTokensProvider
@@ -169,14 +169,14 @@ export type PlasmicHomepage__OverridesType = {
   dirtRichText?: Flex__<typeof DirtRichText>;
   painPointsSection?: Flex__<typeof PainPointsSection>;
   freeBox?: Flex__<"div">;
-  signsCtaSection?: Flex__<typeof SignsCTASection>;
-  dirtFrameworkSection?: Flex__<typeof DirtFrameworkSection>;
-  dirtProcessSection?: Flex__<typeof DirtProcessSection>;
   threeReasonsSection?: Flex__<typeof ThreeReasonsSection>;
+  dirtFrameworkSection?: Flex__<typeof DirtFrameworkSection>;
+  dirtFilesSection?: Flex__<typeof DirtFilesSection>;
+  dirtProcessSection?: Flex__<typeof DirtProcessSection>;
+  prosConsSection?: Flex__<typeof ProsConsSection>;
   sliderSection?: Flex__<typeof SliderSection>;
   turnProjects?: Flex__<"div">;
-  dirtFilesSection?: Flex__<typeof DirtFilesSection>;
-  prosConsSection?: Flex__<typeof ProsConsSection>;
+  signsCtaSection?: Flex__<typeof SignsCTASection>;
   footerSection?: Flex__<typeof FooterSection>;
   img?: Flex__<typeof PlasmicImg__>;
 };
@@ -482,11 +482,35 @@ function PlasmicHomepage__RenderFunc(props: {
             subheading={"Because adopting new software is a pain in the grass."}
           />
 
+          <TestimonialSection
+            authorName={"David Koren"}
+            authorPhoto={"/plasmic/dirt/images/davidKorenPhotoJpg.jpg"}
+            authorRole={
+              "Director of Marketing, DeSimone Consulting Engineering"
+            }
+            backgroundColor={"dirt-green"}
+            body={
+              "We struggled to tell our story in a way that felt true to who we are. Now, our website copy is clear, energised, and genuinely reflects our firm. The process reconnected our team to what we stand for and gave us real confidence in how we communicate our value.\n\nThank you, Nikita! Our brand finally feels like us."
+            }
+            className={classNames(
+              "__wab_instance",
+              sty.testimonialSection__idmN
+            )}
+            customTextColor={``}
+            logo={"/plasmic/dirt/images/deSimoneLogoPng.png"}
+            textColor={"dirt-deep"}
+          />
+
           <PainPointsSection
             data-plasmic-name={"painPointsSection"}
             data-plasmic-override={overrides.painPointsSection}
             className={classNames("__wab_instance", sty.painPointsSection)}
             heading={"They didn't buy. Why?"}
+            mobilePaddingTop={40}
+            paddingBottom={50}
+            paddingTop={
+              hasVariant(globalVariants, "screen", "tablet") ? 100 : undefined
+            }
             slides={
               <React.Fragment>
                 <PainPointSlide
@@ -601,37 +625,89 @@ function PlasmicHomepage__RenderFunc(props: {
               }
             </div>
           </div>
-          <SignsCTASection
-            data-plasmic-name={"signsCtaSection"}
-            data-plasmic-override={overrides.signsCtaSection}
-            className={classNames("__wab_instance", sty.signsCtaSection)}
-            ctaLabel={"Dig in with a call"}
+          <InfoSection
+            className={classNames("__wab_instance", sty.infoSection__wf3C9)}
+            ctaLabel={"We make it happen"}
             ctaLink={"/contact"}
-            headingEnd={"y"}
-            headingHighlight={"DIRT"}
-            headingStart={"Signs it\u2019s time to get "}
+            heading={"Our reputation is ~~soiled~~"}
+            headingHighlight={"solid"}
+            image={
+              "/plasmic/dirt/images/architectWorkingAtHisDeskOnTopOfADirtMoundPng.png"
+            }
+            layout={"imageRight"}
+            richText={
+              <React.Fragment>
+                <div
+                  className={classNames("all", "__wab_text", sty.text__x6629)}
+                >
+                  {
+                    "DIRT was born from a decade of up-close and personal work with architects. Founder Nikita Morell has worked with over 200 architecture firms across 10 countries, and taught hundreds more how to win more (and better) projects. Now we\u2019re going deeper. "
+                  }
+                </div>
+                <div
+                  className={classNames("all", "__wab_text", sty.text__v4TnA)}
+                >
+                  {
+                    "Every DIRT client gets a custom-assembled team of AEC specialists, handpicked for the job. And unlike other agencies, we're not learning your industry on your dime. We know the workflows, technical jargon and painfully slow decision-making processes that come with selling into AEC."
+                  }
+                </div>
+                <div
+                  className={classNames("all", "__wab_text", sty.text__uaaAw)}
+                >
+                  {
+                    "We help you make the tough calls about who to target, what makes you worth choosing, and how to win. "
+                  }
+                </div>
+              </React.Fragment>
+            }
+            subheading={"10+ years working with the firms you're selling to"}
+          />
+
+          <ThreeReasonsSection
+            data-plasmic-name={"threeReasonsSection"}
+            data-plasmic-override={overrides.threeReasonsSection}
+            className={classNames("__wab_instance", sty.threeReasonsSection)}
+            description={
+              "Whether you're launching, scaling or overdue for a website overhaul, we turn what makes your software different into clear messaging and a website that does more of the selling."
+            }
+            headerImage={"/plasmic/dirt/images/craneInDirtWithSilosPng.png"}
+            headingEnd={"gives you three things you won\u2019t find elsewhere"}
+            headingHighlight={"DIRT "}
+            headingStart={``}
           >
-            <SignsCTAItem
-              className={classNames("__wab_instance", sty.signsCtaItem__tnyCd)}
-              text={
-                "You just closed your seed round. Your first 10 customers came from your network. The next 50 won't."
+            <ThreeReasonsItem
+              className={classNames(
+                "__wab_instance",
+                sty.threeReasonsItem___8VKnb
+              )}
+              description={
+                "We've spent over a decade working with architects and AEC businesses. The very people you're trying to sell your software to. We know their workflows, frustrations and technical language. So you won't spend half the project explaining your industry to us."
               }
+              heading={"We know architects and AEC businesses"}
             />
 
-            <SignsCTAItem
-              className={classNames("__wab_instance", sty.signsCtaItem__jjiZe)}
-              text={
-                "Your product has changed a LOT since launch. Your homepage is still selling version 1.0."
+            <ThreeReasonsItem
+              className={classNames(
+                "__wab_instance",
+                sty.threeReasonsItem__exwEv
+              )}
+              description={
+                "We talk to your buyers and  dig into why they bought, what nearly put them off and what they value most. (Spoiler: It's probably not your seamless integration.)"
               }
+              heading={"We interview your buyers"}
             />
 
-            <SignsCTAItem
-              className={classNames("__wab_instance", sty.signsCtaItem__dgV7L)}
-              text={
-                "You're about to make your first marketing hire. Right now their onboarding pack is a pitch deck."
+            <ThreeReasonsItem
+              className={classNames(
+                "__wab_instance",
+                sty.threeReasonsItem__pAoFq
+              )}
+              description={
+                "A positioning deck won't sell your software on its own. We turn the strategy into a commercially credible homepage, sales decks, use case stories, and more. And if you need the website designed and built too, we can handle that too."
               }
+              heading={"We don't stop at strategy"}
             />
-          </SignsCTASection>
+          </ThreeReasonsSection>
           <DirtFrameworkSection
             data-plasmic-name={"dirtFrameworkSection"}
             data-plasmic-override={overrides.dirtFrameworkSection}
@@ -696,257 +772,6 @@ function PlasmicHomepage__RenderFunc(props: {
               overlayColor={"dirt-blue"}
             />
           </DirtFrameworkSection>
-          <DirtProcessSection
-            data-plasmic-name={"dirtProcessSection"}
-            data-plasmic-override={overrides.dirtProcessSection}
-            bottomDescription={
-              "DIRT nails your positioning and messaging first. Then we bring in a designer with a style that matches your message. Instead of a generic template, you get the perfect creative partner for your project."
-            }
-            bottomHeading={"*Note: The DIRT Design Bench is deep and wide"}
-            className={classNames("__wab_instance", sty.dirtProcessSection)}
-            headingEnd={""}
-            headingHighlight={"What's next?"}
-            headingStart={"Positioning nailed. Homepage sorted. "}
-          >
-            <DirtProcessStep
-              className={classNames(
-                "__wab_instance",
-                sty.dirtProcessStep__bx3J3
-              )}
-              description={
-                "Bold visuals that make you unforgettable. (Including your distinctive new logo.)"
-              }
-              heading={"Visual brand identity"}
-              image={"/plasmic/dirt/images/visualBrandIdentityPng.png"}
-              tags={"Logo, Palette, Design Elements"}
-            />
-
-            <DirtProcessStep
-              className={classNames(
-                "__wab_instance",
-                sty.dirtProcessStep__a2Shk
-              )}
-              description={
-                "Your work is state-of-the-art. Your website should be, too."
-              }
-              heading={"Website design + build"}
-              image={"/plasmic/dirt/images/websitePng.png"}
-              tags={"Design, Development, Maintenance"}
-            />
-
-            <DirtProcessStep
-              className={classNames(
-                "__wab_instance",
-                sty.dirtProcessStep___2398S
-              )}
-              description={
-                "We put your positioning to work across sales decks, demo scripts, product launches and feature announcements, case studies and campaigns."
-              }
-              heading={"Sales + Marketing Copy"}
-              image={"/plasmic/dirt/images/winningAssetsPng.png"}
-              tags={
-                "Sales Decks, Buyer-specific Landing Pages, Competitor Comparison Pages, Case Studies"
-              }
-            />
-          </DirtProcessSection>
-          <InfoSection
-            className={classNames("__wab_instance", sty.infoSection__wf3C9)}
-            ctaLabel={"We make it happen"}
-            ctaLink={"/contact"}
-            heading={"Our reputation is ~~soiled~~"}
-            headingHighlight={"solid"}
-            image={
-              "/plasmic/dirt/images/architectWorkingAtHisDeskOnTopOfADirtMoundPng.png"
-            }
-            layout={"imageRight"}
-            richText={
-              <React.Fragment>
-                <div
-                  className={classNames("all", "__wab_text", sty.text__x6629)}
-                >
-                  {
-                    "DIRT was born from a decade of up-close and personal work with architects. Founder Nikita Morell has worked with over 200 architecture firms across 10 countries, and taught hundreds more how to win more (and better) projects. Now we\u2019re going deeper. "
-                  }
-                </div>
-                <div
-                  className={classNames("all", "__wab_text", sty.text__v4TnA)}
-                >
-                  {
-                    "Every DIRT client gets a custom-assembled team of AEC specialists, handpicked for the job. And unlike other agencies, we're not learning your industry on your dime. We know the workflows, technical jargon and painfully slow decision-making processes that come with selling into AEC."
-                  }
-                </div>
-                <div
-                  className={classNames("all", "__wab_text", sty.text__uaaAw)}
-                >
-                  {
-                    "We help you make the tough calls about who to target, what makes you worth choosing, and how to win. "
-                  }
-                </div>
-              </React.Fragment>
-            }
-            subheading={"10+ years working with the firms you're selling to"}
-          />
-
-          <TestimonialSection
-            authorName={"David Koren"}
-            authorPhoto={"/plasmic/dirt/images/davidKorenPhotoJpg.jpg"}
-            authorRole={
-              "Director of Marketing, DeSimone Consulting Engineering"
-            }
-            backgroundColor={"dirt-green"}
-            body={
-              "We struggled to tell our story in a way that felt true to who we are. Now, our website copy is clear, energised, and genuinely reflects our firm. The process reconnected our team to what we stand for and gave us real confidence in how we communicate our value.\n\nThank you, Nikita! Our brand finally feels like us."
-            }
-            className={classNames(
-              "__wab_instance",
-              sty.testimonialSection__idmN
-            )}
-            customTextColor={``}
-            logo={"/plasmic/dirt/images/deSimoneLogoPng.png"}
-            textColor={"dirt-deep"}
-          />
-
-          <ThreeReasonsSection
-            data-plasmic-name={"threeReasonsSection"}
-            data-plasmic-override={overrides.threeReasonsSection}
-            className={classNames("__wab_instance", sty.threeReasonsSection)}
-            description={
-              "Whether you're launching, scaling or overdue for a website overhaul, we turn what makes your software different into clear messaging and a website that does more of the selling."
-            }
-            headerImage={"/plasmic/dirt/images/craneInDirtWithSilosPng.png"}
-            headingEnd={"gives you three things you won\u2019t find elsewhere"}
-            headingHighlight={"DIRT "}
-            headingStart={``}
-          >
-            <ThreeReasonsItem
-              className={classNames(
-                "__wab_instance",
-                sty.threeReasonsItem___8VKnb
-              )}
-              description={
-                "We've spent over a decade working with architects and AEC businesses. The very people you're trying to sell your software to. We know their workflows, frustrations and technical language. So you won't spend half the project explaining your industry to us."
-              }
-              heading={"We know architects and AEC businesses"}
-            />
-
-            <ThreeReasonsItem
-              className={classNames(
-                "__wab_instance",
-                sty.threeReasonsItem__exwEv
-              )}
-              description={
-                "We talk to your buyers and  dig into why they bought, what nearly put them off and what they value most. (Spoiler: It's probably not your seamless integration.)"
-              }
-              heading={"We interview your buyers"}
-            />
-
-            <ThreeReasonsItem
-              className={classNames(
-                "__wab_instance",
-                sty.threeReasonsItem__pAoFq
-              )}
-              description={
-                "A positioning deck won't sell your software on its own. We turn the strategy into a commercially credible homepage, sales decks, use case stories, and more. And if you need the website designed and built too, we can handle that too."
-              }
-              heading={"We don't stop at strategy"}
-            />
-          </ThreeReasonsSection>
-          <SliderSection
-            data-plasmic-name={"sliderSection"}
-            data-plasmic-override={overrides.sliderSection}
-            backgroundImage={"/plasmic/dirt/images/buildingsBackgroundJpg.jpg"}
-            className={classNames("__wab_instance", sty.sliderSection)}
-            editorActiveStop={
-              hasVariant(globalVariants, "screen", "mobile") ? 6 : 1
-            }
-            headingEnd={"the tech talk"}
-            headingMiddle={"DIRT-ify "}
-            headingStart={"Slide to "}
-          >
-            <SliderStop
-              className={classNames("__wab_instance", sty.sliderStop__azpEe)}
-              label={"BORING AF"}
-              text={
-                '"Leverage AI-powered proposal intelligence to streamline pursuit workflows, optimise content management and accelerate business growth."'
-              }
-            >
-              <div className={classNames("all", "__wab_text", sty.text__qyKw7)}>
-                {
-                  '"Leverage AI-powered proposal intelligence to streamline pursuit workflows, optimise content management and accelerate business growth."'
-                }
-              </div>
-            </SliderStop>
-            <SliderStop
-              className={classNames("__wab_instance", sty.sliderStop__j4AKf)}
-              image={"/plasmic/dirt/images/sliderDirt1Png2.png"}
-              label={"WELL, THAT'S A START"}
-              text={
-                '"AI-powered proposal software that helps architecture and engineering firms create proposals faster."'
-              }
-            >
-              <div className={classNames("all", "__wab_text", sty.text__sPgxZ)}>
-                {
-                  '"AI-powered proposal software that helps architecture and engineering firms create proposals faster."'
-                }
-              </div>
-            </SliderStop>
-            <SliderStop
-              className={classNames("__wab_instance", sty.sliderStop__vludv)}
-              image={"/plasmic/dirt/images/sliderDirt2Png2.png"}
-              label={"GETTING WARMER"}
-              text={
-                '"Help AEC marketing teams write proposals faster using existing project experience, staff CVs and past submissions."'
-              }
-            >
-              <div className={classNames("all", "__wab_text", sty.text__lvuhh)}>
-                {
-                  '"Help AEC marketing teams write proposals faster using existing project experience, staff CVs and past submissions."'
-                }
-              </div>
-            </SliderStop>
-            <SliderStop
-              className={classNames("__wab_instance", sty.sliderStop___7LV8G)}
-              image={"/plasmic/dirt/images/sliderDirt3Png.png"}
-              label={"YOU'VE GOT MY ATTENTION"}
-              text={
-                '"Find the right project examples, staff CVs and proposal content without digging through old files."'
-              }
-            >
-              <div className={classNames("all", "__wab_text", sty.text__gTb1U)}>
-                {
-                  '"Find the right project examples, staff CVs and proposal content without digging through old files."'
-                }
-              </div>
-            </SliderStop>
-            <SliderStop
-              className={classNames("__wab_instance", sty.sliderStop__uwXxm)}
-              image={"/plasmic/dirt/images/sliderDirt4Png.png"}
-              label={"WELL, WHY DIDN'T YOU SAY SO?"}
-              text={
-                '"Build proposals faster using your best project experience, staff CVs and past submissions."'
-              }
-            >
-              <div className={classNames("all", "__wab_text", sty.text__hWVbY)}>
-                {
-                  '"Build proposals faster using your best project experience, staff CVs and past submissions."'
-                }
-              </div>
-            </SliderStop>
-            <SliderStop
-              className={classNames("__wab_instance", sty.sliderStop__cvXh)}
-              image={"/plasmic/dirt/images/sliderDirt5Png.png"}
-              label={"NOW WE'VE STRUCK DIRT"}
-              text={'"Turn past projects into winning proposals in minutes."'}
-            >
-              <div
-                data-plasmic-name={"turnProjects"}
-                data-plasmic-override={overrides.turnProjects}
-                className={classNames("all", "__wab_text", sty.turnProjects)}
-              >
-                {'"Turn past projects into winning proposals in minutes."'}
-              </div>
-            </SliderStop>
-          </SliderSection>
           <DirtFilesSection
             data-plasmic-name={"dirtFilesSection"}
             data-plasmic-override={overrides.dirtFilesSection}
@@ -1085,6 +910,59 @@ function PlasmicHomepage__RenderFunc(props: {
               />
             </DirtFile>
           </DirtFilesSection>
+          <DirtProcessSection
+            data-plasmic-name={"dirtProcessSection"}
+            data-plasmic-override={overrides.dirtProcessSection}
+            bottomDescription={
+              "DIRT nails your positioning and messaging first. Then we bring in a designer with a style that matches your message. Instead of a generic template, you get the perfect creative partner for your project."
+            }
+            bottomHeading={"*Note: The DIRT Design Bench is deep and wide"}
+            className={classNames("__wab_instance", sty.dirtProcessSection)}
+            headingEnd={""}
+            headingHighlight={"What's next?"}
+            headingStart={"Positioning nailed. Homepage sorted. "}
+          >
+            <DirtProcessStep
+              className={classNames(
+                "__wab_instance",
+                sty.dirtProcessStep__bx3J3
+              )}
+              description={
+                "Bold visuals that make you unforgettable. (Including your distinctive new logo.)"
+              }
+              heading={"Visual brand identity"}
+              image={"/plasmic/dirt/images/visualBrandIdentityPng.png"}
+              tags={"Logo, Palette, Design Elements"}
+            />
+
+            <DirtProcessStep
+              className={classNames(
+                "__wab_instance",
+                sty.dirtProcessStep__a2Shk
+              )}
+              description={
+                "Your work is state-of-the-art. Your website should be, too."
+              }
+              heading={"Website design + build"}
+              image={"/plasmic/dirt/images/websitePng.png"}
+              tags={"Design, Development, Maintenance"}
+            />
+
+            <DirtProcessStep
+              className={classNames(
+                "__wab_instance",
+                sty.dirtProcessStep___2398S
+              )}
+              description={
+                "We put your positioning to work across sales decks, demo scripts, product launches and feature announcements, case studies and campaigns."
+              }
+              heading={"Sales + Marketing Copy"}
+              image={"/plasmic/dirt/images/winningAssetsPng.png"}
+              tags={
+                "Sales Decks, Buyer-specific Landing Pages, Competitor Comparison Pages, Case Studies"
+              }
+            />
+          </DirtProcessSection>
           <ProsConsSection
             data-plasmic-name={"prosConsSection"}
             data-plasmic-override={overrides.prosConsSection}
@@ -1165,6 +1043,133 @@ function PlasmicHomepage__RenderFunc(props: {
             tagline={"You can wash your hands later"}
           />
 
+          <SliderSection
+            data-plasmic-name={"sliderSection"}
+            data-plasmic-override={overrides.sliderSection}
+            backgroundImage={"/plasmic/dirt/images/buildingsBackgroundJpg.jpg"}
+            className={classNames("__wab_instance", sty.sliderSection)}
+            editorActiveStop={
+              hasVariant(globalVariants, "screen", "mobile") ? 6 : 1
+            }
+            headingEnd={"the tech talk"}
+            headingMiddle={"DIRT-ify "}
+            headingStart={"Slide to "}
+          >
+            <SliderStop
+              className={classNames("__wab_instance", sty.sliderStop__azpEe)}
+              label={"BORING AF"}
+              text={
+                '"Leverage AI-powered proposal intelligence to streamline pursuit workflows, optimise content management and accelerate business growth."'
+              }
+            >
+              <div className={classNames("all", "__wab_text", sty.text__qyKw7)}>
+                {
+                  '"Leverage AI-powered proposal intelligence to streamline pursuit workflows, optimise content management and accelerate business growth."'
+                }
+              </div>
+            </SliderStop>
+            <SliderStop
+              className={classNames("__wab_instance", sty.sliderStop__j4AKf)}
+              image={"/plasmic/dirt/images/sliderDirt1Png2.png"}
+              label={"WELL, THAT'S A START"}
+              text={
+                '"AI-powered proposal software that helps architecture and engineering firms create proposals faster."'
+              }
+            >
+              <div className={classNames("all", "__wab_text", sty.text__sPgxZ)}>
+                {
+                  '"AI-powered proposal software that helps architecture and engineering firms create proposals faster."'
+                }
+              </div>
+            </SliderStop>
+            <SliderStop
+              className={classNames("__wab_instance", sty.sliderStop__vludv)}
+              image={"/plasmic/dirt/images/sliderDirt2Png2.png"}
+              label={"GETTING WARMER"}
+              text={
+                '"Help AEC marketing teams write proposals faster using existing project experience, staff CVs and past submissions."'
+              }
+            >
+              <div className={classNames("all", "__wab_text", sty.text__lvuhh)}>
+                {
+                  '"Help AEC marketing teams write proposals faster using existing project experience, staff CVs and past submissions."'
+                }
+              </div>
+            </SliderStop>
+            <SliderStop
+              className={classNames("__wab_instance", sty.sliderStop___7LV8G)}
+              image={"/plasmic/dirt/images/sliderDirt3Png.png"}
+              label={"YOU'VE GOT MY ATTENTION"}
+              text={
+                '"Find the right project examples, staff CVs and proposal content without digging through old files."'
+              }
+            >
+              <div className={classNames("all", "__wab_text", sty.text__gTb1U)}>
+                {
+                  '"Find the right project examples, staff CVs and proposal content without digging through old files."'
+                }
+              </div>
+            </SliderStop>
+            <SliderStop
+              className={classNames("__wab_instance", sty.sliderStop__uwXxm)}
+              image={"/plasmic/dirt/images/sliderDirt4Png.png"}
+              label={"WELL, WHY DIDN'T YOU SAY SO?"}
+              text={
+                '"Build proposals faster using your best project experience, staff CVs and past submissions."'
+              }
+            >
+              <div className={classNames("all", "__wab_text", sty.text__hWVbY)}>
+                {
+                  '"Build proposals faster using your best project experience, staff CVs and past submissions."'
+                }
+              </div>
+            </SliderStop>
+            <SliderStop
+              className={classNames("__wab_instance", sty.sliderStop__cvXh)}
+              image={"/plasmic/dirt/images/sliderDirt5Png.png"}
+              label={"NOW WE'VE STRUCK DIRT"}
+              text={'"Turn past projects into winning proposals in minutes."'}
+            >
+              <div
+                data-plasmic-name={"turnProjects"}
+                data-plasmic-override={overrides.turnProjects}
+                className={classNames("all", "__wab_text", sty.turnProjects)}
+              >
+                {'"Turn past projects into winning proposals in minutes."'}
+              </div>
+            </SliderStop>
+          </SliderSection>
+          <SignsCTASection
+            data-plasmic-name={"signsCtaSection"}
+            data-plasmic-override={overrides.signsCtaSection}
+            className={classNames("__wab_instance", sty.signsCtaSection)}
+            ctaLabel={"Dig in with a call"}
+            ctaLink={"/contact"}
+            headingEnd={"y"}
+            headingHighlight={"DIRT"}
+            headingStart={"Signs it\u2019s time to get "}
+          >
+            <SignsCTAItem
+              className={classNames("__wab_instance", sty.signsCtaItem__tnyCd)}
+              text={
+                "You just closed your seed round. Your first 10 customers came from your network. The next 50 won't."
+              }
+            />
+
+            <SignsCTAItem
+              className={classNames("__wab_instance", sty.signsCtaItem__jjiZe)}
+              text={
+                "Your product has changed a LOT since launch. Your homepage is still selling version 1.0."
+              }
+            />
+
+            <SignsCTAItem
+              className={classNames("__wab_instance", sty.signsCtaItem__dgV7L)}
+              text={
+                "You're about to make your first marketing hire. Right now their onboarding pack is a pitch deck."
+              }
+            />
+          </SignsCTASection>
           <TestimonialSection
             authorName={"Jason Dunlop"}
             authorPhoto={"/plasmic/dirt/images/jasonDunlopPhotoJpg.jpg"}
@@ -1276,14 +1281,14 @@ const PlasmicDescendants = {
     "dirtRichText",
     "painPointsSection",
     "freeBox",
-    "signsCtaSection",
-    "dirtFrameworkSection",
-    "dirtProcessSection",
     "threeReasonsSection",
+    "dirtFrameworkSection",
+    "dirtFilesSection",
+    "dirtProcessSection",
+    "prosConsSection",
     "sliderSection",
     "turnProjects",
-    "dirtFilesSection",
-    "prosConsSection",
+    "signsCtaSection",
     "footerSection",
     "img"
   ],
@@ -1295,14 +1300,14 @@ const PlasmicDescendants = {
   dirtRichText: ["dirtRichText"],
   painPointsSection: ["painPointsSection"],
   freeBox: ["freeBox"],
-  signsCtaSection: ["signsCtaSection"],
-  dirtFrameworkSection: ["dirtFrameworkSection"],
-  dirtProcessSection: ["dirtProcessSection"],
   threeReasonsSection: ["threeReasonsSection"],
+  dirtFrameworkSection: ["dirtFrameworkSection"],
+  dirtFilesSection: ["dirtFilesSection"],
+  dirtProcessSection: ["dirtProcessSection"],
+  prosConsSection: ["prosConsSection"],
   sliderSection: ["sliderSection", "turnProjects"],
   turnProjects: ["turnProjects"],
-  dirtFilesSection: ["dirtFilesSection"],
-  prosConsSection: ["prosConsSection"],
+  signsCtaSection: ["signsCtaSection"],
   footerSection: ["footerSection", "img"],
   img: ["img"]
 } as const;
@@ -1319,14 +1324,14 @@ type NodeDefaultElementType = {
   dirtRichText: typeof DirtRichText;
   painPointsSection: typeof PainPointsSection;
   freeBox: "div";
-  signsCtaSection: typeof SignsCTASection;
-  dirtFrameworkSection: typeof DirtFrameworkSection;
-  dirtProcessSection: typeof DirtProcessSection;
   threeReasonsSection: typeof ThreeReasonsSection;
+  dirtFrameworkSection: typeof DirtFrameworkSection;
+  dirtFilesSection: typeof DirtFilesSection;
+  dirtProcessSection: typeof DirtProcessSection;
+  prosConsSection: typeof ProsConsSection;
   sliderSection: typeof SliderSection;
   turnProjects: "div";
-  dirtFilesSection: typeof DirtFilesSection;
-  prosConsSection: typeof ProsConsSection;
+  signsCtaSection: typeof SignsCTASection;
   footerSection: typeof FooterSection;
   img: typeof PlasmicImg__;
 };
@@ -1401,14 +1406,14 @@ export const PlasmicHomepage = Object.assign(
     dirtRichText: makeNodeComponent("dirtRichText"),
     painPointsSection: makeNodeComponent("painPointsSection"),
     freeBox: makeNodeComponent("freeBox"),
-    signsCtaSection: makeNodeComponent("signsCtaSection"),
-    dirtFrameworkSection: makeNodeComponent("dirtFrameworkSection"),
-    dirtProcessSection: makeNodeComponent("dirtProcessSection"),
     threeReasonsSection: makeNodeComponent("threeReasonsSection"),
+    dirtFrameworkSection: makeNodeComponent("dirtFrameworkSection"),
+    dirtFilesSection: makeNodeComponent("dirtFilesSection"),
+    dirtProcessSection: makeNodeComponent("dirtProcessSection"),
+    prosConsSection: makeNodeComponent("prosConsSection"),
     sliderSection: makeNodeComponent("sliderSection"),
     turnProjects: makeNodeComponent("turnProjects"),
-    dirtFilesSection: makeNodeComponent("dirtFilesSection"),
-    prosConsSection: makeNodeComponent("prosConsSection"),
+    signsCtaSection: makeNodeComponent("signsCtaSection"),
     footerSection: makeNodeComponent("footerSection"),
     img: makeNodeComponent("img"),
 

@@ -95,13 +95,18 @@ export type PageCtx = {
 export function generateDynamicMetadata($q: any, $ctx: PageCtx) {
   return {
     title: "Work With DIRT | Get in Touch",
-
+    description:
+      "Have a ConTech, construction, property or building-product brand that needs better positioning, messaging, and branding. Get in touch and let’s dig in.",
     openGraph: {
-      title: "Work With DIRT | Get in Touch"
+      title: "Work With DIRT | Get in Touch",
+      description:
+        "Have a ConTech, construction, property or building-product brand that needs better positioning, messaging, and branding. Get in touch and let’s dig in."
     },
     twitter: {
       card: "summary" as const,
-      title: "Work With DIRT | Get in Touch"
+      title: "Work With DIRT | Get in Touch",
+      description:
+        "Have a ConTech, construction, property or building-product brand that needs better positioning, messaging, and branding. Get in touch and let’s dig in."
     },
     alternates: { canonical: "/contact" }
   };
@@ -187,6 +192,21 @@ function PlasmicContact__RenderFunc(props: {
           key="twitter:title"
           property="twitter:title"
           content={pageMetadata.title}
+        />
+        <meta
+          key="description"
+          property="description"
+          content={pageMetadata.description}
+        />
+        <meta
+          key="og:description"
+          property="og:description"
+          content={pageMetadata.description}
+        />
+        <meta
+          key="twitter:description"
+          property="twitter:description"
+          content={pageMetadata.description}
         />
 
         <link rel="canonical" href={pageMetadata.alternates?.canonical} />

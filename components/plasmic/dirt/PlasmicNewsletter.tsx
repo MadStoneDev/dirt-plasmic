@@ -97,19 +97,19 @@ export type PageCtx = {
 
 export function generateDynamicMetadata($q: any, $ctx: PageCtx) {
   return {
-    title: "DIRT Newsletter | Branding Takes for the Built World",
+    title: "DIRT Dispatch | Branding Takes for the Built World",
     description:
-      "In industries where every bid and every project counts, the brands that communicate best will win again and again. We know exactly how to create memorable, project-winning brands. In fact, we’ve done it for years.",
+      "The newsletter for construction, contech, and building material teams who suspect their brand is holding them back.",
     openGraph: {
-      title: "DIRT Newsletter | Branding Takes for the Built World",
+      title: "DIRT Dispatch | Branding Takes for the Built World",
       description:
-        "In industries where every bid and every project counts, the brands that communicate best will win again and again. We know exactly how to create memorable, project-winning brands. In fact, we’ve done it for years."
+        "The newsletter for construction, contech, and building material teams who suspect their brand is holding them back."
     },
     twitter: {
       card: "summary" as const,
-      title: "DIRT Newsletter | Branding Takes for the Built World",
+      title: "DIRT Dispatch | Branding Takes for the Built World",
       description:
-        "In industries where every bid and every project counts, the brands that communicate best will win again and again. We know exactly how to create memorable, project-winning brands. In fact, we’ve done it for years."
+        "The newsletter for construction, contech, and building material teams who suspect their brand is holding them back."
     },
     alternates: { canonical: "/about" }
   };
