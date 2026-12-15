@@ -62,6 +62,7 @@ import {
 import { DirtNav } from "../../sections/DirtNav"; // plasmic-import: CKU2TJ7qFh0A/codeComponent
 import { DirtNavLink } from "../../sections/DirtNavLink"; // plasmic-import: djxf9UfRwps8/codeComponent
 import { NewsletterFormSection } from "../../sections/NewsletterFormSection"; // plasmic-import: XfKpmE3Hd3LP/codeComponent
+import { TestimonialSection } from "../../sections/TestimonialSection"; // plasmic-import: 19614fshNGrI/codeComponent
 import { FooterSection } from "../../sections/FooterSection"; // plasmic-import: I7Z-mxcvFz5C/codeComponent
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: 8kaaMUEQHxomwqwuKNMozy/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: 8kaaMUEQHxomwqwuKNMozy/styleTokensProvider
@@ -120,10 +121,12 @@ export const PlasmicLeadMagnet__ArgProps = new Array<ArgPropType>();
 export type PlasmicLeadMagnet__OverridesType = {
   root?: Flex__<"div">;
   dirtNav?: Flex__<typeof DirtNav>;
+  link?: Flex__<"a"> & Partial<LinkProps>;
   h1?: Flex__<"h1">;
   h3?: Flex__<"h3">;
   newsletterFormSection?: Flex__<typeof NewsletterFormSection>;
   h2?: Flex__<"h2">;
+  testimonialSection?: Flex__<typeof TestimonialSection>;
   footerSection?: Flex__<typeof FooterSection>;
 };
 
@@ -214,6 +217,25 @@ function PlasmicLeadMagnet__RenderFunc(props: {
           <DirtNav
             data-plasmic-name={"dirtNav"}
             data-plasmic-override={overrides.dirtNav}
+            actions={
+              <PlasmicLink__
+                data-plasmic-name={"link"}
+                data-plasmic-override={overrides.link}
+                className={classNames(
+                  "all",
+                  "a",
+                  "a__8kaaM",
+                  "__wab_text",
+                  sty.link
+                )}
+                component={Link}
+                href={`/contact`}
+                legacyBehavior={false}
+                platform={"nextjs"}
+              >
+                {"Contact us"}
+              </PlasmicLink__>
+            }
             className={classNames("__wab_instance", sty.dirtNav)}
             logo={"/plasmic/dirt/images/dirtFinalIdentityLogos06Png.png"}
             menuBackground={"dirt-pop"}
@@ -306,7 +328,20 @@ function PlasmicLeadMagnet__RenderFunc(props: {
                   sty.h1
                 )}
               >
-                {"What the top 5% of AEC tech brands do differently:"}
+                <React.Fragment>
+                  <React.Fragment>{"What the top "}</React.Fragment>
+                  <span
+                    className={
+                      "plasmic_default__all plasmic_default__span plasmic_default__span__8kaaM"
+                    }
+                    style={{ color: "var(--token-5joSP94EMVrt)" }}
+                  >
+                    {"5%"}
+                  </span>
+                  <React.Fragment>
+                    {" of AEC tech brands do differently:"}
+                  </React.Fragment>
+                </React.Fragment>
               </h1>
               <h3
                 data-plasmic-name={"h3"}
@@ -354,7 +389,11 @@ function PlasmicLeadMagnet__RenderFunc(props: {
                 displayMaxWidth={"100%"}
                 displayMinHeight={"0"}
                 displayMinWidth={"0"}
-                displayWidth={"auto"}
+                displayWidth={
+                  hasVariant(globalVariants, "screen", "tablet")
+                    ? "100%"
+                    : "100%"
+                }
                 loading={"lazy"}
                 quality={80}
                 src={{
@@ -383,10 +422,21 @@ function PlasmicLeadMagnet__RenderFunc(props: {
               </h2>
             </div>
           </section>
+          <TestimonialSection
+            data-plasmic-name={"testimonialSection"}
+            data-plasmic-override={overrides.testimonialSection}
+            body={
+              "I wish more AEC tech founders would read this! We see so many companies doing incredibly clever things with technology, but you'd never know it from reading their websites.\n\nNikita breaks down what the brands that stand out are doing differently, with real examples from companies you'll probably recognise. It's refreshingly practical AND fun to read!"
+            }
+            className={classNames("__wab_instance", sty.testimonialSection)}
+          />
+
           <section className={classNames("all", sty.section__aqVn)}>
             <div className={classNames("all", sty.freeBox__u2Esu)}>
               <div className={classNames("all", "__wab_text", sty.text__hL4Ld)}>
-                {"Placeholder text I'm guessing"}
+                {
+                  "Nice things from people who've already got their hands DIRT-y"
+                }
               </div>
               <div className={classNames("all", sty.freeBox__iEb9M)}>
                 <div className={classNames("all", sty.freeBox__dtnvC)}>
@@ -652,17 +702,21 @@ const PlasmicDescendants = {
   root: [
     "root",
     "dirtNav",
+    "link",
     "h1",
     "h3",
     "newsletterFormSection",
     "h2",
+    "testimonialSection",
     "footerSection"
   ],
-  dirtNav: ["dirtNav"],
+  dirtNav: ["dirtNav", "link"],
+  link: ["link"],
   h1: ["h1"],
   h3: ["h3"],
   newsletterFormSection: ["newsletterFormSection"],
   h2: ["h2"],
+  testimonialSection: ["testimonialSection"],
   footerSection: ["footerSection"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
@@ -671,10 +725,12 @@ type DescendantsType<T extends NodeNameType> =
 type NodeDefaultElementType = {
   root: "div";
   dirtNav: typeof DirtNav;
+  link: "a";
   h1: "h1";
   h3: "h3";
   newsletterFormSection: typeof NewsletterFormSection;
   h2: "h2";
+  testimonialSection: typeof TestimonialSection;
   footerSection: typeof FooterSection;
 };
 
@@ -741,10 +797,12 @@ export const PlasmicLeadMagnet = Object.assign(
   {
     // Helper components rendering sub-elements
     dirtNav: makeNodeComponent("dirtNav"),
+    link: makeNodeComponent("link"),
     h1: makeNodeComponent("h1"),
     h3: makeNodeComponent("h3"),
     newsletterFormSection: makeNodeComponent("newsletterFormSection"),
     h2: makeNodeComponent("h2"),
+    testimonialSection: makeNodeComponent("testimonialSection"),
     footerSection: makeNodeComponent("footerSection"),
 
     // Metadata about props expected for PlasmicLeadMagnet
