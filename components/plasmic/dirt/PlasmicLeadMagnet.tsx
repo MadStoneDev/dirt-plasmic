@@ -126,7 +126,6 @@ export type PlasmicLeadMagnet__OverridesType = {
   h3?: Flex__<"h3">;
   newsletterFormSection?: Flex__<typeof NewsletterFormSection>;
   h2?: Flex__<"h2">;
-  testimonialSection?: Flex__<typeof TestimonialSection>;
   footerSection?: Flex__<typeof FooterSection>;
 };
 
@@ -374,10 +373,27 @@ function PlasmicLeadMagnet__RenderFunc(props: {
                 submitButtonTextColour={"dirt-deep"}
                 successMessage={"Thanks for subscribing!"}
                 successMessageColour={"dirt-green"}
-                tags={"DIRT newsletter submission"}
+                tags={"DIRT Lead Magnet"}
                 width={"small"}
               />
             </div>
+          </section>
+          <section className={classNames("all", sty.section___3Dh40)}>
+            <TestimonialSection
+              authorName={"Niknaz Aftahi"}
+              authorPhoto={"/plasmic/dirt/images/photoNiknazAftahiJpg.jpg"}
+              authorRole={"aec+tech"}
+              backgroundColor={"dirt-off-white"}
+              body={
+                "I wish more AEC tech founders would read this! We see so many companies doing incredibly clever things with technology, but you'd never know it from reading their websites.\n\nNikita breaks down what the brands that stand out are doing differently, with real examples from companies you'll probably recognise. It's refreshingly practical AND fun to read!"
+              }
+              className={classNames(
+                "__wab_instance",
+                sty.testimonialSection__acysj
+              )}
+              companyName={""}
+              textColor={"dirt-deep"}
+            />
           </section>
           <section className={classNames("all", sty.section__tq2Kl)}>
             <div className={classNames("all", sty.freeBox__hYffh)}>
@@ -422,15 +438,6 @@ function PlasmicLeadMagnet__RenderFunc(props: {
               </h2>
             </div>
           </section>
-          <TestimonialSection
-            data-plasmic-name={"testimonialSection"}
-            data-plasmic-override={overrides.testimonialSection}
-            body={
-              "I wish more AEC tech founders would read this! We see so many companies doing incredibly clever things with technology, but you'd never know it from reading their websites.\n\nNikita breaks down what the brands that stand out are doing differently, with real examples from companies you'll probably recognise. It's refreshingly practical AND fun to read!"
-            }
-            className={classNames("__wab_instance", sty.testimonialSection)}
-          />
-
           <section className={classNames("all", sty.section__aqVn)}>
             <div className={classNames("all", sty.freeBox__u2Esu)}>
               <div className={classNames("all", "__wab_text", sty.text__hL4Ld)}>
@@ -652,6 +659,23 @@ function PlasmicLeadMagnet__RenderFunc(props: {
               </div>
             </div>
           </section>
+          <section className={classNames("all", sty.section__coKge)}>
+            <TestimonialSection
+              authorName={"Allister Lewis"}
+              authorPhoto={"/plasmic/dirt/images/images1Jpeg.jpg"}
+              authorRole={"ADDD"}
+              backgroundColor={"dirt-green"}
+              body={
+                "As someone who lives and breathes AEC technology, please, PLEASE make it easy for me to understand what your software does! Nikita has pulled together some cracking examples of companies doing just that. It's a great read!"
+              }
+              className={classNames(
+                "__wab_instance",
+                sty.testimonialSection___9PDgz
+              )}
+              companyName={""}
+              textColor={"dirt-deep"}
+            />
+          </section>
           <FooterSection
             data-plasmic-name={"footerSection"}
             data-plasmic-override={overrides.footerSection}
@@ -707,7 +731,6 @@ const PlasmicDescendants = {
     "h3",
     "newsletterFormSection",
     "h2",
-    "testimonialSection",
     "footerSection"
   ],
   dirtNav: ["dirtNav", "link"],
@@ -716,7 +739,6 @@ const PlasmicDescendants = {
   h3: ["h3"],
   newsletterFormSection: ["newsletterFormSection"],
   h2: ["h2"],
-  testimonialSection: ["testimonialSection"],
   footerSection: ["footerSection"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
@@ -730,7 +752,6 @@ type NodeDefaultElementType = {
   h3: "h3";
   newsletterFormSection: typeof NewsletterFormSection;
   h2: "h2";
-  testimonialSection: typeof TestimonialSection;
   footerSection: typeof FooterSection;
 };
 
@@ -802,7 +823,6 @@ export const PlasmicLeadMagnet = Object.assign(
     h3: makeNodeComponent("h3"),
     newsletterFormSection: makeNodeComponent("newsletterFormSection"),
     h2: makeNodeComponent("h2"),
-    testimonialSection: makeNodeComponent("testimonialSection"),
     footerSection: makeNodeComponent("footerSection"),
 
     // Metadata about props expected for PlasmicLeadMagnet

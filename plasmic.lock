@@ -640,12 +640,12 @@
         {
           "type": "renderModule",
           "assetId": "y3z-8oA1vVEH",
-          "checksum": "fee2c9d30246a10d3ed93edde2cc4c8f"
+          "checksum": "a17e86d6399b94097e51b4ccf4ea40cc"
         },
         {
           "type": "cssRules",
           "assetId": "y3z-8oA1vVEH",
-          "checksum": "fee2c9d30246a10d3ed93edde2cc4c8f"
+          "checksum": "a17e86d6399b94097e51b4ccf4ea40cc"
         },
         {
           "type": "image",
@@ -696,6 +696,16 @@
           "assetId": "8kaaMUEQHxomwqwuKNMozy",
           "type": "projectCss",
           "checksum": "978b865b39db5a7fdf65f60a2552b859"
+        },
+        {
+          "type": "image",
+          "assetId": "pLuQq59YRM6V",
+          "checksum": "a82e89ef96fa6108e8f394c8ea684b41"
+        },
+        {
+          "type": "image",
+          "assetId": "P_jzKFnGp7Rj",
+          "checksum": "b3553b263d957bcb95fe366c97a52003"
         }
       ],
       "codegenVersion": "0.0.3"
