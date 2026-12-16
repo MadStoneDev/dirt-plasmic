@@ -686,7 +686,7 @@ function PlasmicLeadMagnet__RenderFunc(props: {
             contactFormMode={"smtp"}
             heading1Uppercase={false}
             midgroundImage={
-              "/plasmic/dirt/images/dirtFooterMidgroundDesktopRevampedPng.png"
+              "/plasmic/dirt/images/dirtFooterMidgroundDesktopRecreatedPng.png"
             }
             mobileBackgroundImage={
               hasVariant(globalVariants, "screen", "mobile")
