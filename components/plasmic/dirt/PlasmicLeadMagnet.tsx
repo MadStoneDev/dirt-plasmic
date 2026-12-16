@@ -396,6 +396,23 @@ function PlasmicLeadMagnet__RenderFunc(props: {
             />
           </section>
           <section className={classNames("all", sty.section__tq2Kl)}>
+            <div className={classNames("all", sty.freeBox__n6MlE)}>
+              <h2
+                data-plasmic-name={"h2"}
+                data-plasmic-override={overrides.h2}
+                className={classNames(
+                  "all",
+                  "h2",
+                  "h2__8kaaM",
+                  "__wab_text",
+                  sty.h2
+                )}
+              >
+                {
+                  "Steal Borrow from some of the smartest brands in AEC software and see exactly what they're doing differently."
+                }
+              </h2>
+            </div>
             <div className={classNames("all", sty.freeBox__hYffh)}>
               <PlasmicImg__
                 alt={""}
@@ -419,23 +436,6 @@ function PlasmicLeadMagnet__RenderFunc(props: {
                   aspectRatio: undefined
                 }}
               />
-            </div>
-            <div className={classNames("all", sty.freeBox__n6MlE)}>
-              <h2
-                data-plasmic-name={"h2"}
-                data-plasmic-override={overrides.h2}
-                className={classNames(
-                  "all",
-                  "h2",
-                  "h2__8kaaM",
-                  "__wab_text",
-                  sty.h2
-                )}
-              >
-                {
-                  "Steal Borrow from some of the smartest brands in AEC software and see exactly what they're doing differently."
-                }
-              </h2>
             </div>
           </section>
           <section className={classNames("all", sty.section__aqVn)}>
