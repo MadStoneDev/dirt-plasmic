@@ -592,9 +592,9 @@ export function FooterSection(plasmicProps: FooterSectionProps) {
           )}
 
           {/* Legal links */}
-          <div className="flex items-center justify-center gap-3 mt-1 font-sans text-lg">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-3 mt-5 md:mt-1 font-sans text-lg">
             <a href="/privacy" data-custom-hover className="text-dirt-off-white/50 hover:text-dirt-pop transition-colors">Privacy Policy</a>
-            <span className="text-dirt-off-white/20">|</span>
+            <span className="hidden md:inline text-dirt-off-white/20">|</span>
             <a href="/terms" data-custom-hover className="text-dirt-off-white/50 hover:text-dirt-pop transition-colors">Terms &amp; Conditions</a>
           </div>
         </div>
